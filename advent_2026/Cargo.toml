@@ -16,6 +16,7 @@ indicatif = { version = "0.17", features = ["rayon"] }
 itertools = "0.13"
 rayon = "1.10"
 fancy-regex = "0.16.2"
+z3 = { version = "0", features = ["gh-release"] }
 
 [profile.release]
 strip = "symbols"
