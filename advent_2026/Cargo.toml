@@ -17,9 +17,16 @@ itertools = "0.13"
 rayon = "1.10"
 fancy-regex = "0.16.2"
 z3 = { version = "0", features = ["gh-release"] }
+crossbeam = { version = "0.8.5", features = ["crossbeam-deque"] }
 
 [profile.release]
 strip = "symbols"
+
+[profile.profiling]
+inherits = "release"
+debug = true
+strip = "none"
+lto = "thin"
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(tarpaulin_include)'] }
